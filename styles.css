@@ -1,0 +1,175 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    font-family: Arial, sans-serif;
+    background: #dcdcdc;
+    color: #111;
+}
+
+body {
+    padding-bottom: 70px;
+}
+
+.site-header {
+    background: #1f4b99;
+    color: #fff;
+    padding: 20px;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo {
+    width: 80px;
+    height: auto;
+}
+
+.header-text div {
+    margin: 4px 0;
+}
+
+.main-content {
+    padding: 24px;
+}
+
+.card {
+    max-width: 900px;
+    margin: 0 auto;
+    background: #efefef;
+    border: 1px solid #bbb;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.card h1 {
+    margin-top: 0;
+    text-align: center;
+}
+
+.test-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.form-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.form-row label {
+    width: 240px;
+    font-weight: bold;
+    padding-top: 10px;
+}
+
+.form-row input[type="text"],
+.form-row input[type="email"],
+.form-row select,
+.form-row textarea {
+    width: 320px;
+    padding: 10px;
+    border: 1px solid #999;
+    border-radius: 6px;
+    font: inherit;
+}
+
+.form-row textarea {
+    resize: vertical;
+}
+
+.checkbox-row input[type="checkbox"] {
+    width: auto;
+    margin-top: 10px;
+}
+
+.button-row button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background: #1f4b99;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.button-row button:hover {
+    background: #183c79;
+}
+
+.report-block {
+    background: #fff;
+    border: 1px solid #bbb;
+    border-radius: 8px;
+    padding: 18px;
+    line-height: 1.8;
+}
+
+.mail-info {
+    margin-top: 16px;
+    padding: 12px;
+    background: #e8f7e8;
+    border: 1px solid #7bbb7b;
+    border-radius: 8px;
+}
+
+.retry-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 18px;
+    background: #fff;
+    border: 2px solid #1f4b99;
+    border-radius: 8px;
+    color: #1f4b99;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.retry-button:hover {
+    background: #e9f1ff;
+}
+
+.print-mode .card {
+    background: #fff;
+    border: none;
+    box-shadow: none;
+}
+
+.print-mode .site-header,
+.print-mode + .site-footer {
+    display: none;
+}
+
+.site-footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+}
+
+@media (max-width: 800px) {
+    .form-row {
+        flex-direction: column;
+    }
+
+    .form-row label,
+    .form-row input[type="text"],
+    .form-row input[type="email"],
+    .form-row select,
+    .form-row textarea {
+        width: 100%;
+    }
+}
