@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа 8</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="header-inner">
+        <img src="logo.png" alt="Логотип университета" class="logo">
+        <div class="header-text">
+            <div>Исламов Е.Р.</div>
+            <div>241-353</div>
+            <div>Лабораторная работа 8</div>
+        </div>
+    </div>
+</header>
+
+<main class="main-content">
+    <section class="card">
+        <h1>Анализ текста</h1>
+
+        <form action="result.php" method="post" class="text-form">
+            <label for="data">Введите текст для анализа</label>
+            <textarea name="data" id="data" rows="12" required></textarea>
+
+            <button type="submit">Анализировать</button>
+        </form>
+    </section>
+</main>
+
+<footer class="site-footer">
+    ЛР 8 | Анализ текста
+</footer>
+</body>
+</html>

@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    min-height: 100%;
+    font-family: Arial, sans-serif;
+    background: #dcdcdc;
+    color: #111;
+}
+
+body {
+    padding-bottom: 70px;
+}
+
+.site-header {
+    background: #1f4b99;
+    color: #fff;
+    padding: 20px;
+}
+
+.header-inner {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo {
+    width: 80px;
+    height: auto;
+}
+
+.header-text div {
+    margin: 4px 0;
+}
+
+.main-content {
+    padding: 24px;
+}
+
+.card {
+    max-width: 1000px;
+    margin: 0 auto;
+    background: #efefef;
+    border: 1px solid #bbb;
+    border-radius: 10px;
+    padding: 24px;
+}
+
+.card h1,
+.card h2 {
+    margin-top: 0;
+}
+
+.text-form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.text-form label {
+    font-weight: bold;
+}
+
+.text-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #999;
+    border-radius: 8px;
+    font: inherit;
+    resize: vertical;
+}
+
+.text-form button,
+.back-link {
+    display: inline-block;
+    align-self: flex-start;
+    padding: 12px 18px;
+    border: none;
+    border-radius: 8px;
+    background: #1f4b99;
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.text-form button:hover,
+.back-link:hover {
+    background: #183c79;
+}
+
+.source-text {
+    background: #fff7cc;
+    border: 1px solid #d8c26a;
+    border-radius: 8px;
+    padding: 16px;
+    font-style: italic;
+    color: #7a4f00;
+    margin-bottom: 20px;
+    white-space: pre-wrap;
+}
+
+.warning-box {
+    padding: 16px;
+    background: #ffe7e7;
+    border: 1px solid #cc6666;
+    border-radius: 8px;
+    color: #8a1f1f;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.result-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 24px;
+    background: #fff;
+}
+
+.result-table th,
+.result-table td {
+    border: 1px solid #000;
+    padding: 10px 12px;
+    vertical-align: top;
+    text-align: left;
+}
+
+.site-footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background: #333;
+    color: #fff;
+    text-align: center;
+    padding: 18px;
+}
